@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "68ae88dcb46df92a38be60a9"
+  },
+  "nombre": "Pablo",
+  "apellido": "Agüera",
+  "edad": 24
+},
+{
+  "_id": {
+    "$oid": "68ae89c6b46df92a38be60aa"
+  },
+  "nombre": "Valentino",
+  "apellido": "Ayala",
+  "edad": 9
+},
+{
+  "_id": {
+    "$oid": "68ae8a3eb46df92a38be60ab"
+  },
+  "nombre": "Bejamin",
+  "apellido": "Miley",
+  "edad": 19
+}]
